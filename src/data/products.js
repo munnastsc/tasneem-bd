@@ -1,5 +1,6 @@
-// Toggle to show/hide all Lab Test UI options across the storefront
+// Toggle to show/hide Lab Test and Origin UI options across the storefront
 export const SHOW_LAB_TEST = false;
+export const SHOW_ORIGIN = false;
 
 export const products = [
   // ==========================================

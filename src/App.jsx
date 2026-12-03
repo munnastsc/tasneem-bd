@@ -34,7 +34,7 @@ import {
   Mail,
   Loader2
 } from 'lucide-react';
-import { products as defaultProducts, bundleItems, reviews, faqs, sourcingStories, SHOW_LAB_TEST } from './data/products';
+import { products as defaultProducts, bundleItems, reviews, faqs, sourcingStories, SHOW_LAB_TEST, SHOW_ORIGIN } from './data/products';
 import AdminPanel from './components/AdminPanel';
 import { logVisitorAction, sendHeartbeat } from './utils/visitorTracker';
 import {
@@ -1158,7 +1158,7 @@ export default function App() {
                   <span className="product-weight-badge">{currentWeight}</span>
                 </div>
 
-                {product.origin && (
+                {SHOW_ORIGIN && product.origin && (
                   <div className="product-origin-badge">
                     <MapPin size={11} color="#059669" />
                     <span>উৎস: {product.origin}</span>
@@ -1476,7 +1476,7 @@ export default function App() {
                 <span>({detailModalProduct.reviewsCount} ভেরিফাইড রিভিউ)</span>
               </div>
 
-              {detailModalProduct.origin && (
+              {SHOW_ORIGIN && detailModalProduct.origin && (
                 <div className="modal-origin-row">
                   <MapPin size={15} color="#059669" />
                   <span><strong>সংগ্রহের নিজস্ব খাঁটি উৎস:</strong> {detailModalProduct.origin}</span>
