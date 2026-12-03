@@ -116,7 +116,7 @@ export const products = [
     rating: 4.9,
     reviewsCount: 310,
     image: "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80",
-    badge: "গাঢ় লালচে সোনালী",
+    badge: "১০০% খাঁটি ও ঘন র' মধু",
     badgeColor: "gold",
     origin: "নাটোর ও রাজশাহী বরই বাগান",
     isSunnah: true,

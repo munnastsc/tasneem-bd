@@ -57,7 +57,7 @@ export default function App() {
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
 
   // Dynamic Product Catalog State (synced with localStorage & Admin Panel)
-  const CATALOG_VERSION = '2026-11-v4';
+  const CATALOG_VERSION = '2026-12-v5';
   const [productList, setProductList] = useState(() => {
     try {
       const storedVer = localStorage.getItem('khatisaoda_catalog_version');
