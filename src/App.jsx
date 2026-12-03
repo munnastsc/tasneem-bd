@@ -57,7 +57,7 @@ export default function App() {
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
 
   // Dynamic Product Catalog State (synced with localStorage & Admin Panel)
-  const CATALOG_VERSION = '2026-12-v6';
+  const CATALOG_VERSION = '2026-12-v7';
   const [productList, setProductList] = useState(() => {
     try {
       const storedVer = localStorage.getItem('khatisaoda_catalog_version');
@@ -1093,7 +1093,7 @@ export default function App() {
                   {selectedCategory === 'nuts' && 'আমেরিকান প্রিমিয়াম কাঠ বাদাম (১৬০০ টাকা/কেজি), ভিয়েতনামি কাজু বাদাম (১৯০০ টাকা/কেজি) এবং ইরানি আস্ত পেস্তা বাদাম (২৬০০ টাকা/কেজি)।'}
                   {selectedCategory === 'spices' && 'মাঠপর্যায়ের কৃষকদের থেকে খাঁটি দেশি হলুদ, বগুড়ার ঝালের শুকনো লাল মরিচ ও নিজস্ব মিলে ভাঙানো খাঁটি প্রিমিয়াম জিরা গুঁড়া। ঘরের বাজারের চেয়েও সাশ্রয়ী মূল্যে শতভাগ খাঁটি নিশ্চয়তা।'}
                   {selectedCategory === 'mango' && 'সাতক্ষীরার সুপ্রসিদ্ধ কলারোয়া ও দেবহাটার প্রাচীন বাগান থেকে সংগৃহীত। কার্বাইড ও ফরমালিনমুক্ত গাছপাকা হিমসাগর—পাতলা খোসা, আঁশহীন রসালো মিষ্টি শাঁস।'}
-                  {selectedCategory === 'other' && 'সম্পূর্ণ ঘরোয়া ও গ্রামীণ পরিবেশে হাতে তৈরি খাঁটি কুমড়ার বড়ি ও ঐতিহ্যবাহী প্রাকৃতিক পণ্যসমূহ।'}
+                  {selectedCategory === 'other' && 'সম্পূর্ণ ঘরোয়া ও গ্রামীণ পরিবেশে হাতে তৈরি খাঁটি কুমড়ার বড়ি, যশোরের খাঁটি খেজুরের গুড় ও ঐতিহ্যবাহী প্রাকৃতিক পণ্যসমূহ।'}
                 </p>
               </div>
             </div>

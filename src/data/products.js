@@ -694,6 +694,54 @@ export const products = [
       "Sun-dried naturally with zero artificial additives",
       "Enhances traditional Bengali fish and vegetable curries"
     ]
+  },
+
+  // ==========================================
+  // ৮. যশোরের খাঁটি খেজুরের গুড় (KHEJUR ER GUR)
+  // ==========================================
+  {
+    id: 71,
+    name: "যশোরের খাঁটি খেজুরের গুড়",
+    nameEn: "Authentic Jessore Pure Date Palm Jaggery (Khejur Gur)",
+    category: "other",
+    categoryName: "অন্যান্য প্রাকৃতিক পণ্য",
+    price: 700,
+    originalPrice: 850,
+    weight: "১ কেজি (প্যাক)",
+    variants: [
+      { label: "৫০০ গ্রাম", labelEn: "500g", price: 360, originalPrice: 430 },
+      { label: "১ কেজি", labelEn: "1kg", price: 700, originalPrice: 850 },
+      { label: "২ কেজি", labelEn: "2kg", price: 1380, originalPrice: 1650 }
+    ],
+    rating: 5.0,
+    reviewsCount: 284,
+    image: "/images/khejur_gur.jpg",
+    badge: "৭০০৳/কেজি (শীতের স্পেশাল)",
+    badgeColor: "gold",
+    origin: "যশোর ও ঝিনাইদহের গাছি সংগৃহীত",
+    isSunnah: false,
+    isBestseller: true,
+    stock: 50,
+    hadith: "প্রাকৃতিক ও নির্ভেজাল খাদ্য সুস্বাস্থ্যের মূল ভিত্তি।",
+    description: "যশোরের গাছিদের কাছ থেকে সরাসরি সংগৃহীত শতভাগ চিনিমুক্ত, হাইড্রোজ ও ফিটকিরিমুক্ত খাঁটি খেজুরের রস থেকে তৈরি আসল দানাদার ও পাটালি খেজুরের গুড়। চমৎকার প্রাকৃতিক সুবাস ও অতুলনীয় স্বাদ—পিঠা, পায়েস ও শীতের যেকোনো মিষ্টি খাবারের সেরা সঙ্গী।",
+    descriptionEn: "100% pure, sugar-free, chemical-free authentic date palm jaggery (Khejur Gur) crafted by traditional gachis in Jessore.",
+    labReport: {
+      labName: "খাদ্য মান নিয়ন্ত্রণ ল্যাব",
+      testId: "FQC-GUR-2026",
+      moisture: "শূন্য কৃত্রিম চিনি",
+      purityScore: "১০০% খাঁটি খেজুরের রস থেকে তৈরি",
+      status: "হাইড্রোজ ও চিনিমুক্ত প্রমাণিত"
+    },
+    benefits: [
+      "শতভাগ সাদা চিনি, হাইড্রোজ ও রাসায়নিক রংমুক্ত খাঁটি গুড়",
+      "আয়রন, পটাশিয়াম ও খনিজ লবণে ভরপুর যা রক্তস্বল্পতা দূর করে",
+      "পিঠা, পায়েস ও খির তৈরিতে এনে দেয় ঐতিহ্যবাহী ঘ্রাণ"
+    ],
+    benefitsEn: [
+      "Zero refined white sugar, hydrose, or artificial bleaching",
+      "Rich in natural iron and minerals for winter energy",
+      "Unmatched authentic aroma for winter pitha and payesh"
+    ]
   }
 ];
 
@@ -708,7 +756,8 @@ export const bundleItems = [
   { id: 'b8', name: 'খাঁটি দেশি ঝালের গুঁড়া (৫০০ গ্রাম)', price: 310, weight: '৫০০ গ্রাম' },
   { id: 'b9', name: 'খাঁটি প্রিমিয়াম জিরা গুঁড়া (২০০ গ্রাম)', price: 250, weight: '২০০ গ্রাম' },
   { id: 'b10', name: 'সাতক্ষীরার হিমসাগর আম (৫ কেজি)', price: 650, weight: '৫ কেজি' },
-  { id: 'b11', name: 'হাতে তৈরি খাঁটি কুমড়ার বড়ি (৫০০ গ্রাম)', price: 410, weight: '৫০০ গ্রাম' }
+  { id: 'b11', name: 'হাতে তৈরি খাঁটি কুমড়ার বড়ি (৫০০ গ্রাম)', price: 410, weight: '৫০০ গ্রাম' },
+  { id: 'b12', name: 'যশোরের খাঁটি খেজুরের গুড় (১ কেজি)', price: 700, weight: '১ কেজি' }
 ];
 
 export const faqs = [
