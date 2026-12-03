@@ -57,7 +57,7 @@ export default function App() {
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
 
   // Dynamic Product Catalog State (synced with localStorage & Admin Panel)
-  const CATALOG_VERSION = '2026-12-v5';
+  const CATALOG_VERSION = '2026-12-v6';
   const [productList, setProductList] = useState(() => {
     try {
       const storedVer = localStorage.getItem('khatisaoda_catalog_version');
@@ -1074,6 +1074,7 @@ export default function App() {
                 {selectedCategory === 'nuts' && '🥜'}
                 {selectedCategory === 'spices' && '🌶️'}
                 {selectedCategory === 'mango' && '🥭'}
+                {selectedCategory === 'other' && '📦'}
               </span>
               <div>
                 <h3>
@@ -1083,6 +1084,7 @@ export default function App() {
                   {selectedCategory === 'nuts' && 'প্রিমিয়াম বাদাম সম্ভার - কাজু, কাঠ ও পেস্তা বাদাম (উৎস: ক্যালিফোর্নিয়া, ভিয়েতনাম ও ইরান)'}
                   {selectedCategory === 'spices' && 'খাঁটি মশলা সম্ভার - হলুদ গুঁড়া, ঝালের গুঁড়া ও জিরা গুঁড়া (ঘরের বাজারের চেয়েও সাশ্রয়ী মূল্যে)'}
                   {selectedCategory === 'mango' && 'সাতক্ষীরার বিখ্যাত কলারোয়ার কেমিক্যালমুক্ত গাছপাকা হিমসাগর আম (উৎস: সাতক্ষীরা)'}
+                  {selectedCategory === 'other' && 'হাতে তৈরি ঐতিহ্যবাহী গ্রামীণ খাদ্য সম্ভার'}
                 </h3>
                 <p>
                   {selectedCategory === 'ghee' && 'সাতক্ষীরার গ্রাম থেকে সংগৃহীত খাঁটি গাভীর দুধ থেকে কাঠের আগুনে জ্বাল দিয়ে তৈরি নিখুঁত সোনালী দানাদার ঘি। জিরো কেমিক্যাল ও কোনো কৃত্রিম গন্ধ বা রঙ নেই।'}
@@ -1091,6 +1093,7 @@ export default function App() {
                   {selectedCategory === 'nuts' && 'আমেরিকান প্রিমিয়াম কাঠ বাদাম (১৬০০ টাকা/কেজি), ভিয়েতনামি কাজু বাদাম (১৯০০ টাকা/কেজি) এবং ইরানি আস্ত পেস্তা বাদাম (২৬০০ টাকা/কেজি)।'}
                   {selectedCategory === 'spices' && 'মাঠপর্যায়ের কৃষকদের থেকে খাঁটি দেশি হলুদ, বগুড়ার ঝালের শুকনো লাল মরিচ ও নিজস্ব মিলে ভাঙানো খাঁটি প্রিমিয়াম জিরা গুঁড়া। ঘরের বাজারের চেয়েও সাশ্রয়ী মূল্যে শতভাগ খাঁটি নিশ্চয়তা।'}
                   {selectedCategory === 'mango' && 'সাতক্ষীরার সুপ্রসিদ্ধ কলারোয়া ও দেবহাটার প্রাচীন বাগান থেকে সংগৃহীত। কার্বাইড ও ফরমালিনমুক্ত গাছপাকা হিমসাগর—পাতলা খোসা, আঁশহীন রসালো মিষ্টি শাঁস।'}
+                  {selectedCategory === 'other' && 'সম্পূর্ণ ঘরোয়া ও গ্রামীণ পরিবেশে হাতে তৈরি খাঁটি কুমড়ার বড়ি ও ঐতিহ্যবাহী প্রাকৃতিক পণ্যসমূহ।'}
                 </p>
               </div>
             </div>

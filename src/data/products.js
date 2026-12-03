@@ -646,6 +646,54 @@ export const products = [
       "Rich in dietary vitamin A and C for energy and vitality",
       "Silky fiberless sweet pulp beloved by kids and families"
     ]
+  },
+
+  // ==========================================
+  // ৭. হাতে তৈরি খাঁটি কুমড়ার বড়ি (HOMEMADE BORI)
+  // ==========================================
+  {
+    id: 70,
+    name: "হাতে তৈরি খাঁটি কুমড়ার বড়ি",
+    nameEn: "Premium Handmade Kumrar Bori (Dal Bori)",
+    category: "other",
+    categoryName: "অন্যান্য প্রাকৃতিক পণ্য",
+    price: 799,
+    originalPrice: 950,
+    weight: "১ কেজি (প্যাক)",
+    variants: [
+      { label: "২৫০ গ্রাম", labelEn: "250g", price: 210, originalPrice: 250 },
+      { label: "৫০০ গ্রাম", labelEn: "500g", price: 410, originalPrice: 480 },
+      { label: "১ কেজি", labelEn: "1kg", price: 799, originalPrice: 950 }
+    ],
+    rating: 5.0,
+    reviewsCount: 142,
+    image: "/images/kumrar_bori.jpg",
+    badge: "হাতে তৈরি ৭৯৯৳/কেজি",
+    badgeColor: "gold",
+    origin: "পাবনা ও বগুড়ার ঐতিহ্যবাহী গ্রাম",
+    isSunnah: false,
+    isBestseller: true,
+    stock: 40,
+    hadith: "পরিচ্ছন্ন ও হাতে তৈরি ঘরোয়া আহারে রয়েছে বরকত।",
+    description: "খাঁটি দেশি মাষকলাই ডাল ও পরিপক্ব চালকুমড়া দিয়ে সম্পূর্ণ গ্রামীণ পরিবেশে কড়া রোদে শুকিয়ে হাতে তৈরি প্রিমিয়াম কুমড়ার বড়ি। কোনো ময়দা, আটা বা কৃত্রিম রং ছাড়া শতভাগ খাঁটি। মাছ, শাকসবজি ও ঝোল তরকারিতে আনে অসাধারণ ঐতিহ্যবাহী স্বাদ।",
+    descriptionEn: "Authentic sun-dried handmade Kumrar Bori crafted from pure black gram (mashkalai dal) and winter ash gourd. Zero flour filler or preservatives.",
+    labReport: {
+      labName: "খাদ্য মান নিয়ন্ত্রণ ল্যাব",
+      testId: "FQC-BORI-2026",
+      moisture: "৬.৮% (আদর্শ মচমচে শুষ্কতা)",
+      purityScore: "১০০% খাঁটি মাষকলাই ডাল ও চালকুমড়া",
+      status: "ময়দা বা কোনো প্রিজারভেটিভমুক্ত"
+    },
+    benefits: [
+      "উচ্চ প্রোটিন ও ফাইবার সমৃদ্ধ ঐতিহ্যবাহী গ্রামীণ খাদ্য",
+      "কোনো আটা বা ময়দার ভেজাল ছাড়া খাঁটি মাষকলাই ডাল দিয়ে তৈরি",
+      "মাছ, লাউ, সিম ও বেগুন ভুনায় এনে দেয় অতুলনীয় স্বাদ"
+    ],
+    benefitsEn: [
+      "Rich in plant protein from pure mashkalai dal",
+      "Sun-dried naturally with zero artificial additives",
+      "Enhances traditional Bengali fish and vegetable curries"
+    ]
   }
 ];
 
@@ -659,7 +707,8 @@ export const bundleItems = [
   { id: 'b7', name: 'খাঁটি দেশি হলুদ গুঁড়া (৫০০ গ্রাম)', price: 250, weight: '৫০০ গ্রাম' },
   { id: 'b8', name: 'খাঁটি দেশি ঝালের গুঁড়া (৫০০ গ্রাম)', price: 310, weight: '৫০০ গ্রাম' },
   { id: 'b9', name: 'খাঁটি প্রিমিয়াম জিরা গুঁড়া (২০০ গ্রাম)', price: 250, weight: '২০০ গ্রাম' },
-  { id: 'b10', name: 'সাতক্ষীরার হিমসাগর আম (৫ কেজি)', price: 650, weight: '৫ কেজি' }
+  { id: 'b10', name: 'সাতক্ষীরার হিমসাগর আম (৫ কেজি)', price: 650, weight: '৫ কেজি' },
+  { id: 'b11', name: 'হাতে তৈরি খাঁটি কুমড়ার বড়ি (৫০০ গ্রাম)', price: 410, weight: '৫০০ গ্রাম' }
 ];
 
 export const faqs = [
