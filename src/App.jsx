@@ -34,7 +34,7 @@ import {
   Mail,
   Loader2
 } from 'lucide-react';
-import { products as defaultProducts, bundleItems, reviews, faqs, sourcingStories } from './data/products';
+import { products as defaultProducts, bundleItems, reviews, faqs, sourcingStories, SHOW_LAB_TEST } from './data/products';
 import AdminPanel from './components/AdminPanel';
 import { logVisitorAction, sendHeartbeat } from './utils/visitorTracker';
 import {
@@ -871,7 +871,7 @@ export default function App() {
                     <ShieldCheck size={22} />
                   </div>
                   <div>
-                    <p>ল্যাব সার্টিফাইড ও শতভাগ খাঁটি</p>
+                    <p>{SHOW_LAB_TEST ? 'ল্যাব সার্টিফাইড ও শতভাগ খাঁটি' : 'শতভাগ খাঁটি ও প্রাকৃতিক মান'}</p>
                     <span>১০০% প্রাকৃতিক, নিরাপদ ও ভেজালমুক্ত</span>
                   </div>
                 </div>
@@ -943,8 +943,17 @@ export default function App() {
               <ShieldCheck size={22} />
             </div>
             <div className="pillar-content">
-              <h4>ল্যাব টেস্ট সার্টিফাইড</h4>
-              <p>সায়েন্স ল্যাব ও বিএসটিআই টেস্টেড</p>
+              {SHOW_LAB_TEST ? (
+                <>
+                  <h4>ল্যাব টেস্ট সার্টিফাইড</h4>
+                  <p>সায়েন্স ল্যাব ও বিএসটিআই টেস্টেড</p>
+                </>
+              ) : (
+                <>
+                  <h4>১০০% খাঁটি ও প্রাকৃতিক</h4>
+                  <p>কোনো কেমিক্যাল বা ভেজাল নেই</p>
+                </>
+              )}
             </div>
           </div>
 
@@ -1202,7 +1211,7 @@ export default function App() {
                 )}
 
                 {/* Lab Test Viewer Button */}
-                {product.labReport && (
+                {SHOW_LAB_TEST && product.labReport && (
                   <button
                     className="lab-test-btn-trigger"
                     onClick={() => setLabModalProduct(product)}
@@ -1570,7 +1579,7 @@ export default function App() {
       )}
 
       {/* 12. Lab Test Report Modal */}
-      {labModalProduct && (
+      {SHOW_LAB_TEST && labModalProduct && (
         <div className="modal-overlay-luxury" onClick={() => setLabModalProduct(null)}>
           <div className="modal-lab-content" onClick={e => e.stopPropagation()}>
             <button className="modal-close-btn" onClick={() => setLabModalProduct(null)}>
@@ -1672,7 +1681,9 @@ export default function App() {
                   <div className="step-row">
                     <div className="step-circle done">✓</div>
                     <div>
-                      <p style={{ fontWeight: '700', fontSize: '0.85rem' }}>২. কোয়ালিটি ল্যাব চেক ও প্যাকিং সম্পন্ন</p>
+                      <p style={{ fontWeight: '700', fontSize: '0.85rem' }}>
+                        {SHOW_LAB_TEST ? '২. কোয়ালিটি ল্যাব চেক ও প্যাকিং সম্পন্ন' : '২. কোয়ালিটি চেক ও প্যাকিং সম্পন্ন'}
+                      </p>
                       <span style={{ fontSize: '0.75rem', color: '#64748b' }}>নিরাপদ এয়ারটাইট সিলিং</span>
                     </div>
                   </div>
@@ -2161,7 +2172,7 @@ export default function App() {
           <div className="footer-col">
             <h4>গ্রাহক সেবা ও নীতি</h4>
             <a href="#!">টেস্ট অ্যান্ড রিটার্ন পলিসি</a>
-            <a href="#!">ল্যাব টেস্ট ভেরিফিকেশন</a>
+            {SHOW_LAB_TEST && <a href="#!">ল্যাব টেস্ট ভেরিফিকেশন</a>}
             <a href="#!">ডেলিভারি চার্জ ও সময়সীমা</a>
             <a href="#!">প্রাইভেসি ও শর্তাবলী</a>
             <button
