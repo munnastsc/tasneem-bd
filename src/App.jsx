@@ -863,8 +863,8 @@ export default function App() {
             <div className="hero-image-showcase">
               <div className="hero-main-img-card">
                 <img
-                  src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80"
-                  alt="Pure and Authentic Food"
+                  src="/images/hero_combo.jpg"
+                  alt="খাঁটি সওদা - মধু, ঘি, সরিষার তেল, বাদাম, মশলা ও আম"
                 />
                 <div className="hero-floating-badge">
                   <div className="icon-box">
